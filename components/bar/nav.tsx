@@ -1,9 +1,12 @@
+"use client";
+
 import { useTheme } from "next-themes";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faMoon, faSun } from "@fortawesome/free-solid-svg-icons";
 import data from "@/components/data.json";
 import styles from "@/components/bar/bar.module.css";
 
-function NavBarItem({ item }) {
+function NavBarItem({ item }: { item: string[] }) {
   return (
     <div className={styles.item}>
       <a href={item[1]}>{item[0]}</a>
@@ -23,10 +26,10 @@ function ThemeToggle() {
         aria-label="Toggle dark mode"
       >
         <span className="dark:hidden">
-          <FontAwesomeIcon icon="fa-solid fa-moon" />
+          <FontAwesomeIcon icon={faMoon} />
         </span>
         <span className="hidden dark:inline">
-          <FontAwesomeIcon icon="fa-solid fa-sun" />
+          <FontAwesomeIcon icon={faSun} />
         </span>
       </button>
     </div>
