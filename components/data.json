@@ -39,18 +39,24 @@
         ["Microsoft DP-900: Azure Data Fundamentals", "https://www.credly.com/badges/e7a1c3d1-69cb-49c7-88e2-c4e102a97198/public_url", "2021"]
     ],
     "experiences": [
+        ["November 2026 - Present", "AI and Full Stack Engineer", "Freelance", "https://juliagsy.github.io",
+            [
+                "Developing an agentic AI application for business support and document query, mainly for internal use within a consulting firm. ",
+                "Tech Stack: Python, FastAPI, PostgreSQL, Docker, GCP"
+            ], "Malaysia (Remote)"
+        ],
         ["April 2025 - November 2026", "Founding AI Engineer (Full Stack)", "Unify", "https://unify.ai",
             [
-                "Agentic AI Systems: Developed LLM agentic systems, leveraging harness and context engineering for enabling tools, loops and various task executions. Introduced knowledge and skills modules as memory for agents to reference on task execution. Also involved RAG by wiring up relevant integrations and searches (including web) to further widen agent's awareness where relevant.",
-                "AI Assistant Communications: Enabled the omni-channel communications infrastructure powering the AI assistant — voice calls, multi-channel messaging (Slack, Microsoft Teams, Discord, WhatsApp), emails, and in-app chat/calls — integrating Twilio, LiveKit, platform bot frameworks and third-party APIs.",
-                "Live Meeting Attendance: Built the assistant's ability to join Google Meet and Microsoft Teams calls as a real participant, with two-way screenshare, in-meeting chat and auto-leave — via a Recall.ai bridge.",
-                "Voice Identity & Call Recording: Built speaker diarization with voice-fingerprint labelling, splitting co-located speakers sharing a single microphone through per-utterance embedding clustering, alongside call recording/egress and speech-aligned transcripts with in-app playback.",
-                "AI Desktop & Browser Control: Built a vision-based (VLM) computer-use agent that automates tasks across remote Ubuntu, Windows and macOS desktops, with CLI-installable clients for connecting a user's own machine.",
-                "Organisation Support: Built multi-tenant organisation features on top of personal workspaces — member management and invites, role-based access control with custom roles, ownership transfer, and project/resource sharing.",
+                "Agentic AI Systems: Developed LLM agentic systems, leveraging harness and context engineering for enabling tools, loops and various task executions. Introduced knowledge (RAG) and skills integrations (MCP) as memory/tools for agents to reference and use on task execution for better agent awareness.",
+                "AI Assistant Communications: Enabled the omni-channel communications infrastructure powering the AI assistant’s voice in calls, multi-channel messaging (Slack, Microsoft Teams, Discord, WhatsApp), emails, and in-app chat/calls, integrating Twilio, LiveKit, platform bot frameworks and third-party APIs.",
+                "Live Meeting Attendance: Built the assistant's ability to join Google Meet and Microsoft Teams calls as a real participant, with two-way screenshare, in-meeting chat and auto-leave, via a Recall.ai bridge as they had exclusive access to transcription and participant tracking APIs.",
+                "Voice Identity & Call Recording: Built speaker diarization with voice-fingerprint labelling for identifying existing users, splitting co-located speakers sharing a single microphone through per-utterance embedding clustering, alongside call recording/egress through LIveKit and speech-aligned transcripts with in-app playback.",
+                "AI Desktop & Browser Control: Built a vision-based (vLLM) computer-use agent that automates tasks across remote Ubuntu, Windows and macOS desktops, with CLI-installable clients for connecting a user's own machine.",
+                "Organisation Support: Built multi-tenant organisation features with administrative console, with features such as member management and invites, role-based access control with custom roles, ownership transfer, and project/resource sharing.",
                 "Tech Stack: Python, TypeScript, Node.js, React.js, Next.js, FastAPI, PostgreSQL, Docker, Kubernetes, GCP, LiveKit, Playwright, Git"
             ], "London, United Kingdom (Remote)", "/static/unify_ref_2026.pdf"
         ],
-        ["September 2024 - March 2025", "Machine Learning Engineer (Data Science)", "Petronas", "https://www.petronas.com", 
+        ["September 2024 - March 2025", "Machine Learning Engineer (Intermediate)", "Petronas", "https://www.petronas.com", 
             [
                 "End-to-end model development and deployment, such as data analysis, model training, hyperparameters tuning, model selection and cloud deployment on Azure.", 
                 "Worked with linear models, trees, random forest, XG boost and light gradient boosting machine (LGBM).", 
