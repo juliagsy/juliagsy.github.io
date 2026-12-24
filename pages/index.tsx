@@ -42,14 +42,14 @@ export default function Home() {
 
         <p className="component-title">Experiences</p>
         {
-          data.experiences.slice(0, 2).map((item) => (
+          data.experiences.slice(0, 3).map((item) => (
             <Experience key={item[0] as Key} item={item} />
           ))
         }
         
         <p className="component-title">Projects</p>
         {
-          data.projects.slice(0, 3).map((item) => (
+          data.projects.slice(0, 2).map((item) => (
             <Project key={item[0] as Key} item={item} />
           ))
         }
