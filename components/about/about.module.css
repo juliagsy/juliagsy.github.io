@@ -9,3 +9,7 @@
 .item a:hover {
     @apply text-violet-700;
 }
+
+:global(.dark) .item a:hover {
+    @apply text-violet-400;
+}

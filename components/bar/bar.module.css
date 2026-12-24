@@ -1,11 +1,21 @@
 .bar {
-    @apply fixed w-[100%] flex flex-row flex-wrap justify-center bg-white py-[2%] print:hidden;
+    @apply fixed w-[100%] flex flex-row flex-wrap justify-center bg-white text-black py-[2%] print:hidden transition-colors;
+}
+
+:global(.dark) .bar {
+    @apply bg-zinc-950 text-white;
 }
 
 .item {
     @apply px-[1%];
 }
 
-.item a:hover {
+.item a:hover,
+.item button:hover {
     @apply text-violet-700;
+}
+
+:global(.dark) .item a:hover,
+:global(.dark) .item button:hover {
+    @apply text-violet-400;
 }

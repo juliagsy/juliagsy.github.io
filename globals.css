@@ -2,13 +2,11 @@
 @tailwind components;
 @tailwind utilities;
 
-
 /* global */
 
 body {
-  @apply bg-sky-50 mt-[15%] mb-[20%] md:my-[12%] lg:my-[9%] font-serif text-base md:text-lg print:m-0 print:bg-white;
+  @apply bg-sky-50 text-slate-950 dark:bg-[#051829] dark:text-slate-100 mt-[15%] mb-[20%] md:my-[12%] lg:my-[9%] font-serif text-base md:text-lg print:m-0 print:bg-white print:text-black transition-colors;
 }
-
 
 /* custom */
 
@@ -25,22 +23,19 @@ body {
 }
 
 .main-partition-left {
-  @apply align-middle my-auto h-[2px] bg-gradient-to-l from-violet-700;
+  @apply align-middle my-auto h-[2px] bg-gradient-to-l from-violet-700 dark:from-violet-400;
 }
 
 .main-partition-right {
-  @apply align-middle my-auto h-[2px] bg-gradient-to-r from-violet-700;
+  @apply align-middle my-auto h-[2px] bg-gradient-to-r from-violet-700 dark:from-violet-400;
 }
 
-/* The Others page: icon and label only, no card around them. Block so the link fills its
-   grid cell rather than making only the text clickable, sized to match .cardTitle so the
-   menu reads at the same weight the cards did. */
 .tool-link {
   @apply block text-xl md:text-2xl lg:text-3xl underline;
 }
 
 .tool-link:hover {
-  @apply text-violet-700;
+  @apply text-violet-700 dark:text-violet-400;
 }
 
 .item-anchor {
@@ -63,15 +58,15 @@ body {
 }
 
 .filter-item {
-  @apply rounded-lg bg-white px-4 py-1;
+  @apply rounded-lg bg-white dark:bg-[#09243c] px-4 py-1 transition-colors;
 }
 
 .filter-item:hover {
-  @apply text-violet-700;
+  @apply text-violet-700 dark:text-violet-400;
 }
 
 .filter-item-active {
-  @apply bg-violet-700 text-white;
+  @apply bg-violet-700 dark:bg-violet-500 text-white;
 }
 
 .filter-item-active:hover {
@@ -79,11 +74,11 @@ body {
 }
 
 .search-box {
-  @apply w-[100%] border-black border-solid border-[3px] rounded-lg px-[2%] py-[1%] bg-white;
+  @apply w-[100%] border-black dark:border-sky-900 border-solid border-[3px] rounded-lg px-[2%] py-[1%] bg-white dark:bg-[#09243c] dark:text-slate-100;
 }
 
 .search-box:focus {
-  @apply outline-none border-violet-700;
+  @apply outline-none border-violet-700 dark:border-violet-400;
 }
 
 .show-toggle {
@@ -91,28 +86,20 @@ body {
 }
 
 .show-toggle:hover {
-  @apply text-violet-700;
+  @apply text-violet-700 dark:text-violet-400;
 }
 
-
-/* papers gallery — 3 across on wide screens, stacking down to 1 on phones.
-   3 columns only from xl: at lg a third of the width leaves a 258px card, where
-   a median paper title runs to 5 lines. */
+/* papers gallery */
 
 .paper-gallery {
   @apply grid grid-cols-1 gap-5 py-[3%] md:grid-cols-2 xl:grid-cols-3;
 }
 
-/* smaller than .cardTitle, which is sized for a full-width card */
 .paper-title {
   @apply text-lg md:text-xl;
 }
 
-
-/* blog — the only place the site renders raw HTML, so every element markdown can
-   emit needs a rule here. Tailwind's preflight strips heading sizes and list
-   markers, and tailwind.config.ts does not scan content/, so a class written
-   inside a post would be purged: styling lives in these descendant rules. */
+/* blog */
 
 .post-soon {
   @apply text-center py-[10%] text-xl md:text-2xl lg:text-3xl;
@@ -122,17 +109,12 @@ body {
   @apply text-center py-[2%];
 }
 
-/* date and tags each get their own row */
 .post-meta p {
   @apply py-1;
 }
 
-/* Separates the meta block from the article, standing in for the rules that used to
-   flank the title. Matched to .post-body's column rather than the page width so it
-   reads as the article's top edge, and to .cardPartition's gradient so a post and its
-   card on the blog list agree. */
 .post-partition {
-  @apply h-[2px] max-w-[70ch] mx-auto bg-gradient-to-r from-violet-800 via-violet-300 to-violet-500;
+  @apply h-[2px] max-w-[70ch] mx-auto bg-gradient-to-r from-violet-800 via-violet-300 to-violet-500 dark:from-violet-400 dark:via-violet-700 dark:to-violet-400;
 }
 
 .post-back-bar {
@@ -140,12 +122,11 @@ body {
 }
 
 .post-back {
-  @apply rounded-lg bg-white border-black border-solid border-[2px] px-5 py-2;
+  @apply rounded-lg bg-white dark:bg-[#09243c] border-black dark:border-sky-900 border-solid border-[2px] px-5 py-2 transition-colors;
 }
 
-/* inverts to the accent, matching .filter-item-active */
 .post-back:hover {
-  @apply bg-violet-700 border-violet-700 text-white;
+  @apply bg-violet-700 border-violet-700 dark:bg-violet-500 dark:border-violet-500 text-white;
 }
 
 .post-body {
@@ -181,24 +162,23 @@ body {
 }
 
 .post-body a:hover {
-  @apply text-violet-700;
+  @apply text-violet-700 dark:text-violet-400;
 }
 
 .post-body code {
-  @apply bg-white rounded px-[0.4em] py-[0.1em] font-mono text-sm md:text-base;
+  @apply bg-white dark:bg-[#09243c] rounded px-[0.4em] py-[0.1em] font-mono text-sm md:text-base;
 }
 
 .post-body pre {
-  @apply bg-white border-black border-solid border-[3px] rounded-lg p-[3%] my-[4%] overflow-x-auto;
+  @apply bg-white dark:bg-[#09243c] border-black dark:border-sky-900 border-solid border-[3px] rounded-lg p-[3%] my-[4%] overflow-x-auto;
 }
 
-/* the <pre> already supplies the box, so the nested <code> must not draw a second one */
 .post-body pre code {
   @apply bg-transparent p-0;
 }
 
 .post-body blockquote {
-  @apply border-l-[3px] border-violet-700 pl-[4%] my-[4%] italic;
+  @apply border-l-[3px] border-violet-700 dark:border-violet-400 pl-[4%] my-[4%] italic;
 }
 
 .post-body img {
@@ -206,15 +186,13 @@ body {
 }
 
 .post-body hr {
-  @apply h-[2px] my-[7%] border-0 bg-gradient-to-r from-violet-800 via-violet-300 to-violet-500;
+  @apply h-[2px] my-[7%] border-0 bg-gradient-to-r from-violet-800 via-violet-300 to-violet-500 dark:from-violet-400 dark:via-violet-700 dark:to-violet-400;
 }
 
-/* tables — the wrapper is added by the marked hook in components/blog.ts, and
-   carries the border and the horizontal scroll so a wide table never stretches
-   the column. The table itself keeps real table layout. */
+/* tables */
 
 .post-table {
-  @apply my-[4%] overflow-x-auto rounded-lg border-black border-solid border-[2px] bg-white;
+  @apply my-[4%] overflow-x-auto rounded-lg border-black dark:border-sky-900 border-solid border-[2px] bg-white dark:bg-[#09243c];
 }
 
 .post-body table {
@@ -222,7 +200,7 @@ body {
 }
 
 .post-body thead {
-  @apply bg-violet-200;
+  @apply bg-violet-200 dark:bg-violet-950;
 }
 
 .post-body th {
@@ -230,21 +208,17 @@ body {
 }
 
 .post-body td {
-  @apply px-4 py-2 text-left align-top border-t-[1px] border-black/10;
+  @apply px-4 py-2 text-left align-top border-t-[1px] border-black/10 dark:border-white/10;
 }
 
-/* column separators — on the sibling rather than every cell, so the table keeps
-   no border down its outer edges, where .post-table already draws one */
 .post-body th + th, .post-body td + td {
-  @apply border-l-[1px] border-black/10;
+  @apply border-l-[1px] border-black/10 dark:border-white/10;
 }
 
-/* zebra striping, kept faint so the violet header stays the loudest thing */
 .post-body tbody tr:nth-child(2n) {
-  @apply bg-sky-50;
+  @apply bg-sky-50 dark:bg-[#051829]/60;
 }
 
-/* the cells supply their own padding */
 .post-body table p {
   @apply my-0;
 }

@@ -12,7 +12,7 @@ function TechIcon({ label, children }) {
     return (
         <div className={`${styles.item} group relative text-lg md:text-xl lg:text-2xl`}>
             <div>{children}</div>
-            <span className="pointer-events-none absolute bottom-full left-1/2 z-10 mb-1 hidden -translate-x-1/2 whitespace-nowrap rounded-lg border-[2px] border-solid border-black bg-white px-2 py-[1px] text-xs no-underline group-hover:block">
+            <span className="pointer-events-none absolute bottom-full left-1/2 z-10 mb-1 hidden -translate-x-1/2 whitespace-nowrap rounded-lg border-[2px] border-solid border-black dark:border-white bg-white dark:bg-[#09243c] text-slate-950 dark:text-slate-100 px-2 py-[1px] text-xs no-underline group-hover:block">
                 {label}
             </span>
         </div>
@@ -34,7 +34,7 @@ function TechLogo({ item }) {
     return (
         <TechIcon label={item[1]}>
             <img
-                className="inline-block h-[1em] w-auto align-[-0.125em]"
+                className="inline-block h-[1em] w-auto align-[-0.125em] dark:invert"
                 src={`/static/logo/${item[0]}.svg`}
                 alt={item[1]}
             />

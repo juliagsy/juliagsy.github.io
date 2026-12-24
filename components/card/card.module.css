@@ -1,5 +1,9 @@
 .card {
-  @apply border-black border-solid border-[3px] rounded-lg p-[2%];
+  @apply border-black border-solid border-[3px] rounded-lg p-[2%] transition-colors;
+}
+
+:global(.dark) .card {
+  @apply border-white;
 }
 
 .cardTitle {
@@ -18,6 +22,14 @@
   @apply text-violet-700;
 }
 
+:global(.dark) .cardDesc a:hover {
+  @apply text-violet-400;
+}
+
 .cardPartition {
   @apply h-[2px] my-[3%] md:my-[1%] bg-gradient-to-r from-violet-800 via-violet-300 to-violet-500;
-}  
+}
+
+:global(.dark) .cardPartition {
+  @apply from-violet-400 via-violet-700 to-violet-400;
+}
